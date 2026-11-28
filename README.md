@@ -351,22 +351,22 @@
 
 ## 配套工具
 
-本仓库使用 Prettier 统一格式化 Markdown，另有 Python 辅助脚本用于概念扫描与链接校验。完整工作流（编辑 → 格式化 → 提交 → 推送）遵循仓库既有约定执行。
+本仓库使用格式化脚本处理 Markdown 业务规则，再由 Prettier 完成通用排版；另有 Python 辅助脚本用于概念扫描与链接校验。完整工作流（编辑 → 格式化 → 提交 → 推送）遵循仓库既有约定执行。
 
-### Prettier — Markdown 格式化
+### `scripts/md-format.mjs` — Markdown 格式化
 
-使用 Prettier 3 + `prettier-plugin-lint-md`，按 `.prettierrc.json` 统一处理缩进（4 空格）、空行压缩、中英文与中文数字间距、加粗标记空格等。lint-md 中与仓库约定冲突的规则（中文语境半角括号改全角、强制代码块语言、删除标题末尾标点、省略号归一、特殊字符清理）已在配置中关闭。
+`npm run format` 调用 `scripts/md-format.mjs`：先执行仓库业务规则，再调用 Prettier 3 + `prettier-plugin-lint-md` 统一通用排版。业务规则包括括号中英匹配、引号 → 「」『』、数字区间 `-` → `~`、删除标题序号、删除独立成行的 `---`、删除内容文章一级标题、列表项结尾 `；`/`。`、KaTeX 数学区内剥离链接语法。
+
+Prettier 按 `.prettierrc.json` 处理缩进（4 空格）、空行压缩、中英文与中文数字间距、加粗标记空格等。lint-md 中与仓库约定冲突的规则（中文语境半角括号改全角、强制代码块语言、删除标题末尾标点、省略号归一、特殊字符清理）已在配置中关闭。
 
 **使用方式**（在仓库根目录运行）：
 
 ```powershell
-npm install                                 # 首次安装依赖
-npm run format                              # 全量格式化
-npm run format:check                        # CI 只读检查
-npx prettier --write "璃月/璃月铁路概况.md"  # 处理单个文件
+npm install                                                    # 首次安装依赖
+npm run format                                                 # 全量格式化（业务规则 + Prettier）
+npm run format:check                                           # CI 只读检查
+node scripts/md-format.mjs --write "璃月/璃月铁路概况.md"       # 处理单个文件
 ```
-
-以下约定 Prettier 无法表达，需写作时人工遵守：括号按内容语言选中英文（不含中文用半角）、英文引号 → 「」『』、数字区间 `-` → `~`、标题序号、独立成行的 `---`、内容文章的一级标题、列表项结尾 `；`/`。`、KaTeX 数学区内的链接语法。
 
 ### `concept_linker.py` — 概念扫描、术语索引与链接校验
 

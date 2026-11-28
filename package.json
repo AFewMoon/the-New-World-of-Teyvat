@@ -4,8 +4,8 @@
   "private": true,
   "description": "Markdown 格式工具链",
   "scripts": {
-    "format": "prettier --write \"**/*.md\"",
-    "format:check": "prettier --check \"**/*.md\""
+    "format": "node scripts/md-format.mjs --write",
+    "format:check": "node scripts/md-format.mjs --check"
   },
   "devDependencies": {
     "prettier": "^3.6.0",
