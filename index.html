@@ -6953,10 +6953,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#prettier-markdown" class="md-nav__link">
+  <a href="#scriptsmd-formatmjs-markdown" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Prettier — Markdown 格式化
+        scripts/md-format.mjs — Markdown 格式化
       
     </span>
   </a>
@@ -7640,16 +7640,16 @@
 </tbody>
 </table>
 <h2 id="_34">配套工具<a class="headerlink" href="#_34" title="Permanent link">&para;</a></h2>
-<p>本仓库使用 Prettier 统一格式化 Markdown，另有 Python 辅助脚本用于概念扫描与链接校验。完整工作流（编辑 → 格式化 → 提交 → 推送）遵循仓库既有约定执行。</p>
-<h3 id="prettier-markdown">Prettier — Markdown 格式化<a class="headerlink" href="#prettier-markdown" title="Permanent link">&para;</a></h3>
-<p>使用 Prettier 3 + <code>prettier-plugin-lint-md</code>，按 <code>.prettierrc.json</code> 统一处理缩进（4 空格）、空行压缩、中英文与中文数字间距、加粗标记空格等。lint-md 中与仓库约定冲突的规则（中文语境半角括号改全角、强制代码块语言、删除标题末尾标点、省略号归一、特殊字符清理）已在配置中关闭。</p>
+<p>本仓库使用格式化脚本处理 Markdown 业务规则，再由 Prettier 完成通用排版；另有 Python 辅助脚本用于概念扫描与链接校验。完整工作流（编辑 → 格式化 → 提交 → 推送）遵循仓库既有约定执行。</p>
+<h3 id="scriptsmd-formatmjs-markdown"><code>scripts/md-format.mjs</code> — Markdown 格式化<a class="headerlink" href="#scriptsmd-formatmjs-markdown" title="Permanent link">&para;</a></h3>
+<p><code>npm run format</code> 调用 <code>scripts/md-format.mjs</code>：先执行仓库业务规则，再调用 Prettier 3 + <code>prettier-plugin-lint-md</code> 统一通用排版。业务规则包括括号中英匹配、引号 → 「」『』、数字区间 <code>-</code> → <code>~</code>、删除标题序号、删除独立成行的 <code>---</code>、删除内容文章一级标题、列表项结尾 <code>；</code>/<code>。</code>、KaTeX 数学区内剥离链接语法。</p>
+<p>Prettier 按 <code>.prettierrc.json</code> 处理缩进（4 空格）、空行压缩、中英文与中文数字间距、加粗标记空格等。lint-md 中与仓库约定冲突的规则（中文语境半角括号改全角、强制代码块语言、删除标题末尾标点、省略号归一、特殊字符清理）已在配置中关闭。</p>
 <p><strong>使用方式</strong>（在仓库根目录运行）：</p>
-<div class="highlight"><pre><span></span><code><span class="n">npm</span> <span class="n">install</span>                                 <span class="c"># 首次安装依赖</span>
-<span class="n">npm</span> <span class="n">run</span> <span class="n">format</span>                              <span class="c"># 全量格式化</span>
-<span class="n">npm</span> <span class="n">run</span> <span class="n">format</span><span class="p">:</span><span class="n">check</span>                        <span class="c"># CI 只读检查</span>
-<span class="n">npx</span> <span class="n">prettier</span> <span class="p">-</span><span class="n">-write</span> <span class="s2">"璃月/璃月铁路概况.md"</span>  <span class="c"># 处理单个文件</span>
+<div class="highlight"><pre><span></span><code><span class="n">npm</span> <span class="n">install</span>                                                    <span class="c"># 首次安装依赖</span>
+<span class="n">npm</span> <span class="n">run</span> <span class="n">format</span>                                                 <span class="c"># 全量格式化（业务规则 + Prettier）</span>
+<span class="n">npm</span> <span class="n">run</span> <span class="n">format</span><span class="p">:</span><span class="n">check</span>                                           <span class="c"># CI 只读检查</span>
+<span class="n">node</span> <span class="n">scripts</span><span class="p">/</span><span class="n">md-format</span><span class="p">.</span><span class="n">mjs</span> <span class="p">-</span><span class="n">-write</span> <span class="s2">"璃月/璃月铁路概况.md"</span>       <span class="c"># 处理单个文件</span>
 </code></pre></div>
-<p>以下约定 Prettier 无法表达，需写作时人工遵守：括号按内容语言选中英文（不含中文用半角）、英文引号 → 「」『』、数字区间 <code>-</code> → <code>~</code>、标题序号、独立成行的 <code>---</code>、内容文章的一级标题、列表项结尾 <code>；</code>/<code>。</code>、KaTeX 数学区内的链接语法。</p>
 <h3 id="concept_linkerpy"><code>concept_linker.py</code> — 概念扫描、术语索引与链接校验<a class="headerlink" href="#concept_linkerpy" title="Permanent link">&para;</a></h3>
 <p>扫描仓库 Markdown，维护概念映射 (<code>tools/concept_mappings.json</code>) 并生成分类术语索引 (<code>tools/术语索引/</code>)；同时按「链接规范」校验全库正文链接的完整性与路径写法：</p>
 <div class="highlight"><pre><span></span><code><span class="p">&amp;</span> <span class="s2">"C:\Program\anaconda3\python.exe"</span> <span class="n">concept_linker</span><span class="p">.</span><span class="n">py</span> <span class="p">-</span><span class="n">-refresh</span>    <span class="c"># 全量刷新（扫描 + 重建索引）</span>
