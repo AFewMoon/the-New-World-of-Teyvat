@@ -17,7 +17,7 @@
   <!-- ═══════════ 第 1 区左 · 蒲公英航空 ═══════════ -->
   <g>
     <rect x="60" y="146" width="1140" height="800" rx="14" fill="#161313" stroke="#D98F89" stroke-width="2"/>
-    <text x="84" y="188" font-size="20" font-weight="700" fill="#FFEFE7">蒲公英航空公司 (Dandelion Airlines)</text>
+    <text x="84" y="188" font-size="20" font-weight="700" fill="#FFEFE7">蒲公英航空公司</text>
     <text x="84" y="216" font-size="13" fill="#FFEFE7">蒙德唯一的定期国际客运航司 · 覆盖商务、旅游、探亲全品类需求</text>
     <!-- 股权条 -->
     <rect x="84" y="234" width="1092" height="66" rx="10" fill="#161313"/>
@@ -68,7 +68,7 @@
   <!-- ═══════════ 第 1 区右 · 晨曦酒庄航空 ═══════════ -->
   <g>
     <rect x="1240" y="146" width="1100" height="800" rx="14" fill="#FFEFE7" stroke="#D98F89" stroke-width="1.5"/>
-    <text x="1264" y="188" font-size="20" font-weight="700" fill="#161313">晨曦酒庄航空公司 (Dawn Winery Aviation, DWA)</text>
+    <text x="1264" y="188" font-size="20" font-weight="700" fill="#161313">晨曦酒庄航空公司 (DWA)</text>
     <text x="1264" y="216" font-size="13" fill="#161313">以货运、包机、通航服务为核心的多元化航空企业 · 晨曦酒庄集团全资控股</text>
     <rect x="1264" y="234" width="1052" height="60" rx="10" fill="#FFEFE7"/>
     <text x="1288" y="260" font-size="12.5" fill="#161313"><tspan font-weight="700" fill="#161313">总部：</tspan>摩根罗特城堡　<tspan font-weight="700" fill="#161313">主基地：</tspan>蒙德自由国际机场（货运机坪）＋ 荆夫骑士国际机场</text>

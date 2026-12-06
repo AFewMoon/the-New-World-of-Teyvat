@@ -56,7 +56,7 @@
     <text x="1264" y="188" font-size="19" font-weight="700" fill="#FEF5D4">两大基础网络运营商</text>
     <!-- 风声 -->
     <rect x="1264" y="206" width="1052" height="180" rx="10" fill="#3B3338" stroke="#5BBBBC" stroke-width="1.5"/>
-    <text x="1288" y="236" font-size="15.5" font-weight="700" fill="#FEF5D4">风声电讯 (Wind Sound Telecom, WST) —— 蒙德最大全业务运营商</text>
+    <text x="1288" y="236" font-size="15.5" font-weight="700" fill="#FEF5D4">风声电讯 (WST) —— 蒙德最大全业务运营商</text>
     <rect x="1288" y="248" width="179" height="22" fill="url(#anemoTop)"/><rect x="1467" y="248" width="95" height="22" fill="#5BBBBC"/><rect x="1562" y="248" width="253" height="22" fill="#5BBBBC"/>
     <text x="1377" y="263" text-anchor="middle" font-size="11" font-weight="700" fill="#FEF5D4">国有 34%</text>
     <text x="1515" y="263" text-anchor="middle" font-size="11" font-weight="700" fill="#3B3338">酒业 18%</text>
@@ -266,7 +266,7 @@
     </g>
     <!-- 风之神的光纤计划 -->
     <rect x="84" y="2342" width="2256" height="164" rx="10" fill="url(#anemoTop)"/>
-    <text x="108" y="2372" font-size="15.5" font-weight="700" fill="#FEF5D4">「风之神的光纤」(The Anemo Fibre)：2022 TE 启动 · 目标 2030 TE 综合覆盖率 90% 以上 · 继续市场化运作而非直接出资</text>
+    <text x="108" y="2372" font-size="15.5" font-weight="700" fill="#FEF5D4">「风之神的光纤」：2022 TE 启动 · 目标 2030 TE 综合覆盖率 90% 以上 · 继续市场化运作而非直接出资</text>
     <g font-size="12" fill="#3B3338">
       <text x="108" y="2402">① 普遍服务基金：向基础运营商按营收征 2%，补贴欠达区域建网者与合作社；</text>
       <text x="108" y="2430">② 频谱优惠：欠达区域建站减免频率占用费；</text>

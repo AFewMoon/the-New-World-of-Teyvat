@@ -12,7 +12,7 @@
   <rect width="2000" height="1150" fill="#FFEFE7"/>
 
   <text x="1000" y="56" text-anchor="middle" font-size="38" font-weight="700" fill="#161313">「岩契通」票务体系图</text>
-  <text x="1000" y="92" text-anchor="middle" font-size="15" fill="#161313">Rock-Contract Pass (RCP) IC 卡 · 名义跨系统通刷 · 实质融合未畅通</text>
+  <text x="1000" y="92" text-anchor="middle" font-size="15" fill="#161313">岩契通 (RCP) IC 卡 · 名义跨系统通刷 · 实质融合未畅通</text>
   <line x1="240" y1="112" x2="1760" y2="112" stroke="#911A31" stroke-width="2.5"/>
   <polygon points="1000,106 1010,112 1000,118 990,112" fill="#911A31"/>
 
@@ -30,7 +30,7 @@
     <rect x="620" y="300" width="760" height="180" rx="22" fill="url(#goldTop)" stroke="#911A31" stroke-width="3"/>
     <rect x="644" y="324" width="380" height="132" rx="12" fill="#FFEFE7"/>
     <text x="834" y="382" text-anchor="middle" font-size="26" font-weight="700" fill="#161313">岩契通</text>
-    <text x="834" y="416" text-anchor="middle" font-size="13" fill="#161313">Rock-Contract Pass</text>
+    <text x="834" y="416" text-anchor="middle" font-size="13" fill="#161313">岩契通</text>
     <text x="834" y="440" text-anchor="middle" font-size="12" fill="#911A31">RCP · IC 卡</text>
     <rect x="1048" y="340" width="300" height="72" rx="10" fill="#161313" stroke="#911A31" stroke-width="1.5"/>
     <text x="1198" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#FFEFE7">岩契通票务联盟</text>

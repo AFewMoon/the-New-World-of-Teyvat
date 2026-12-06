@@ -45,7 +45,7 @@
     <rect x="1240" y="146" width="1100" height="652" rx="14" fill="#161313" stroke="#D98F89" stroke-width="2"/>
     <text x="1264" y="188" font-size="20" font-weight="700" fill="#FFEFE7">两大国际机场参数对照</text>
     <rect x="1264" y="208" width="1052" height="280" rx="10" fill="#161313" stroke="#D98F89" stroke-width="1.5"/>
-    <text x="1288" y="242" font-size="16" font-weight="700" fill="#FFEFE7">蒙德自由国际机场 (Mondstadt Liberty International Airport)</text>
+    <text x="1288" y="242" font-size="16" font-weight="700" fill="#FFEFE7">蒙德自由国际机场</text>
     <text x="1288" y="270" font-size="12.5" fill="#FFEFE7">等级 5 E 级（可接纳 ZF-48 起降，未投入商业运营）· 蒙德城南郊约 24 km · 风起地正北 6 km</text>
     <text x="1288" y="296" font-size="12.5" fill="#FFEFE7">跑道 3 条：3800 m × 1 ＋ 3200 m × 2（沥青混凝土）· 航站楼 T1（国际／国内干线）＋T2（低成本及包机）</text>
     <text x="1288" y="322" font-size="12.5" fill="#FFEFE7">年吞吐能力：近期 1400 万人次；TE 2031 启动远期扩容（T1 指廊延长＋T2 卫星厅），TE 2035 达 1800 万人次</text>
@@ -54,7 +54,7 @@
     <text x="1288" y="402" font-size="12.5" font-weight="700" fill="#FFEFE7">定位：蒙德面向提瓦特的第一门户 · 全国最大客运枢纽</text>
     <text x="2290" y="270" text-anchor="end" font-size="24" font-weight="700" fill="#FFEFE7">1400 万</text>
     <rect x="1264" y="504" width="1052" height="252" rx="10" fill="#FFEFE7" stroke="#D98F89" stroke-width="1.5"/>
-    <text x="1288" y="538" font-size="16" font-weight="700" fill="#161313">荆夫骑士国际机场 (Dornman Knight International Airport)</text>
+    <text x="1288" y="538" font-size="16" font-weight="700" fill="#161313">荆夫骑士国际机场</text>
     <text x="1288" y="566" font-size="12.5" fill="#161313">等级 5 E 级 · 荆夫市北部郊区 · 荆夫港以东 12 km</text>
     <text x="1288" y="592" font-size="12.5" fill="#161313">跑道 2 条：3000 m ＋ 2600 m（沥青混凝土）· 航站楼 T1 年吞吐能力 600 万人次</text>
     <text x="1288" y="618" font-size="12.5" fill="#161313">地面交通：荆夫港市域铁路支线「骑士机场站」；机场快速路直连荆夫港自由贸易区</text>
@@ -101,13 +101,13 @@
     <text x="1264" y="860" font-size="20" font-weight="700" fill="#161313">机型生态：三分天下的竞争态势</text>
     <text x="1264" y="888" font-size="13" fill="#161313">ZF-16 夭折留下的「空中皮卡」真空，由本土制造商与进口机型共同填补</text>
     <rect x="1264" y="906" width="1052" height="150" rx="10" fill="#161313"/>
-    <text x="1288" y="936" font-size="14" font-weight="700" fill="#FFEFE7">本土主力：「蒲公英」系列 (Dandelion Series)</text>
+    <text x="1288" y="936" font-size="14" font-weight="700" fill="#FFEFE7">本土主力：「蒲公英」系列</text>
     <text x="1288" y="962" font-size="12" fill="#FFEFE7">蒙德风机制造集团航空事业部出品（脱胎于风能技术研发中心），以高可靠性与适应草地跑道著称：</text>
     <text x="1288" y="988" font-size="12" fill="#FFEFE7">DND-1 四座活塞 · DND-2 六座涡桨 · DND-3 九座涡桨客货混运型——起降距离仅需 450 米，</text>
     <text x="1288" y="1014" font-size="12" fill="#FFEFE7">广泛用于偏远乡镇通勤与花卉冷链运输。</text>
     <text x="2290" y="942" text-anchor="end" font-size="13" font-weight="700" fill="#FFEFE7">守本土</text>
     <rect x="1264" y="1068" width="512" height="130" rx="10" fill="#FFEFE7" stroke="#D98F89"/>
-    <text x="1288" y="1098" font-size="13.5" font-weight="700" fill="#161313">「风车菊」系列 (Windwheel Series)</text>
+    <text x="1288" y="1098" font-size="13.5" font-weight="700" fill="#161313">「风车菊」系列</text>
     <text x="1288" y="1124" font-size="12" fill="#161313">晨曦酒庄领小型航空器制造商出品；</text>
     <text x="1288" y="1150" font-size="12" fill="#161313">WWA-1 五座涡桨主打高端商务通勤，</text>
     <text x="1288" y="1176" font-size="12" fill="#161313">受企业高管与富裕农场主青睐。</text>
@@ -137,7 +137,7 @@
     <text x="108" y="1540" font-size="12" fill="#FFEFE7">周末驾自己的小飞机从蒙德城飞往晨曦酒庄享用午餐，是中产阶层的一种生活方式。</text>
     <rect x="84" y="1574" width="1092" height="104" rx="10" fill="#161313"/>
     <text x="108" y="1604" font-size="13.5" font-weight="700" fill="#FFEFE7">小型通航公司 ≈ 50 余家（运营 1~5 架）</text>
-    <text x="108" y="1630" font-size="12" fill="#FFEFE7">空中出租车、观光飞行、飞行培训；典型如「清泉空中巴士」(Springvale Air Bus)——</text>
+    <text x="108" y="1630" font-size="12" fill="#FFEFE7">空中出租车、观光飞行、飞行培训；典型如「清泉空中巴士」——</text>
     <text x="108" y="1656" font-size="12" fill="#FFEFE7">每天执飞清泉镇—蒙德城—施特恩堡定时航班，单程仅 40 分钟，票价不及铁路一等座。</text>
     <rect x="84" y="1690" width="1092" height="88 " rx="10" fill="#161313"/>
     <text x="108" y="1720" font-size="13.5" font-weight="700" fill="#FFEFE7">大企业自有机队</text>

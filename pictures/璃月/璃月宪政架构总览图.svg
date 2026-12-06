@@ -91,7 +91,7 @@
   <g>
     <!-- 众议院 -->
     <rect x="80" y="594" width="1040" height="430" rx="14" fill="#2E2F3B" stroke="#9A1F2C" stroke-width="2"/>
-    <text x="104" y="634" font-size="22" font-weight="700" fill="#FEEDDD">众议院 House of Representatives</text>
+    <text x="104" y="634" font-size="22" font-weight="700" fill="#FEEDDD">众议院</text>
     <text x="104" y="662" font-size="13" fill="#FEEDDD">最高国家权力机关 · 代表全民意志</text>
     <text x="104" y="696" font-size="13" font-weight="700" fill="#FEEDDD">运作机制</text>
     <text x="104" y="722" font-size="13" fill="#FEEDDD">· 议员约 1200 人，由全国各府、郡按人口比例直选产生</text>
@@ -111,7 +111,7 @@
   <g>
     <!-- 参议院 -->
     <rect x="1280" y="594" width="1040" height="430" rx="14" fill="#FEEDDD" stroke="#9A1F2C" stroke-width="2"/>
-    <text x="1304" y="634" font-size="22" font-weight="700" fill="#2E2F3B">参议院 Senate</text>
+    <text x="1304" y="634" font-size="22" font-weight="700" fill="#2E2F3B">参议院</text>
     <text x="1304" y="662" font-size="13" fill="#9A1F2C">众议院常设机构 · 具体立法机关</text>
     <text x="1304" y="696" font-size="13" font-weight="700" fill="#2E2F3B">运作机制</text>
     <text x="1304" y="722" font-size="13" fill="#2E2F3B">· 由众议院从其代表中选举出约 150 名精英议员组成</text>

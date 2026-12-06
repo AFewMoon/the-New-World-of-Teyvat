@@ -45,7 +45,7 @@
 
     <!-- 工党 -->
     <rect x="508" y="146" width="580" height="560" rx="14" fill="#FEEDDD" stroke="#9A1F2C" stroke-width="1.5"/>
-    <text x="532" y="182" font-size="17" font-weight="700" fill="#9A1F2C">蒙德工党 (Labour) —— 第一大党 · 执政</text>
+    <text x="532" y="182" font-size="17" font-weight="700" fill="#9A1F2C">蒙德工党 —— 第一大党 · 执政</text>
     <text x="532" y="206" font-size="11.5" fill="#2E2F3B">TE 2014 首次参选即执政 · 票仓：旧城区中低收入社区·码头工·矿区·高校</text>
     <rect x="532" y="220" width="532" height="106" rx="8" fill="#2E2F3B"/>
     <text x="556" y="246" font-size="12.5" font-weight="700" fill="#FEEDDD">左派 · 民主社会主义 —— 凯亚·亚尔伯里奇</text>

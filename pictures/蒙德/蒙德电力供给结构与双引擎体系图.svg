@@ -117,7 +117,7 @@
     <text x="1038" y="968" text-anchor="middle" font-size="12.5" fill="#FEF5D4">总装机居提瓦特前列</text>
     <!-- 龙头企业 -->
     <rect x="84" y="1006" width="1092" height="74" rx="10" fill="#3B3338" stroke="#5BBBBC" stroke-width="1.2"/>
-    <text x="108" y="1036" font-size="13.5" font-weight="700" fill="#FEF5D4">龙头企业「星落风能集团」(Starfall Wind Energy Group)</text>
+    <text x="108" y="1036" font-size="13.5" font-weight="700" fill="#FEF5D4">龙头企业「星落风能集团」</text>
     <text x="108" y="1062" font-size="12.5" fill="#FEF5D4">蒙德最大风电运营商；设备制造子公司向须弥、纳塔出口大型风机整机与叶片，产业链完整。</text>
     <!-- 三大技术优势 -->
     <text x="84" y="1116" font-size="14" font-weight="700" fill="#FEF5D4">技术研发三大领先领域（多所世界级风能研究所）</text>
@@ -165,7 +165,7 @@
     <text x="1288" y="1038" font-size="12" fill="#FEF5D4">气流流经时，节点与大气之间的风元素力场变化被天然激发——风起地等节点密集区效应最显著</text>
     <line x1="1790" y1="1056" x2="1790" y2="1076" stroke="#5BBBBC" stroke-width="2.5" marker-end="url(#arrowG)"/>
     <rect x="1264" y="1082" width="1052" height="64" rx="10" fill="#3B3338"/>
-    <text x="1288" y="1108" font-size="13.5" font-weight="700" fill="#FEF5D4">③ 风元素感应阵列 (Anemo Induction Array)</text>
+    <text x="1288" y="1108" font-size="13.5" font-weight="700" fill="#FEF5D4">③ 风元素感应阵列</text>
     <text x="1288" y="1132" font-size="12" fill="#FEF5D4">核心组件：多组以风晶石为核心材料的感应单元，捕捉力场变化并将其转化为电能</text>
     <line x1="1790" y1="1150" x2="1790" y2="1170" stroke="#5BBBBC" stroke-width="2.5" marker-end="url(#arrowG)"/>
     <rect x="1264" y="1176" width="1052" height="54" rx="10" fill="url(#anemoTop)"/>
