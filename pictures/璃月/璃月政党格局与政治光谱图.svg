@@ -29,7 +29,7 @@
     <rect x="60" y="150" width="2280" height="430" rx="14" fill="#2E2F3B" stroke="#9A1F2C" stroke-width="2.5"/>
     <rect x="84" y="176" width="260" height="38" rx="19" fill="url(#goldTop)"/>
     <text x="214" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#FEEDDD">执 政 党</text>
-    <text x="380" y="204" font-size="24" font-weight="700" fill="#FEEDDD">璃月人民党 (Liyue People's Party, LPP)</text>
+    <text x="380" y="204" font-size="24" font-weight="700" fill="#FEEDDD">璃月人民党 (LPP)</text>
     <!-- 三栏 -->
     <text x="84" y="262" font-size="14" font-weight="700" fill="#FEEDDD">诞生背景</text>
     <text x="84" y="290" font-size="13" fill="#FEEDDD">· 原七星激进改革派（以刻晴为首）牵头，</text>

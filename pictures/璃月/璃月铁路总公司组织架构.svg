@@ -16,7 +16,7 @@
 
   <!-- ═══════════ 标题区 ═══════════ -->
   <text x="1200" y="58" text-anchor="middle" font-size="40" font-weight="700" fill="#161313">璃月铁路总公司组织架构图</text>
-  <text x="1200" y="96" text-anchor="middle" font-size="15" fill="#161313">Liyue Railway Corporation (LRC) · 副部级混合所有制企业 · 注册资本 4,800 亿璃月元 · 总部：璃港府中央商务区</text>
+  <text x="1200" y="96" text-anchor="middle" font-size="15" fill="#161313">LRC · 副部级混合所有制企业 · 注册资本 4,800 亿璃月元 · 总部：璃港府中央商务区</text>
   <line x1="220" y1="118" x2="2180" y2="118" stroke="#911A31" stroke-width="2.5"/>
   <polygon points="1200,112 1210,118 1200,124 1190,118" fill="#911A31"/>
 
