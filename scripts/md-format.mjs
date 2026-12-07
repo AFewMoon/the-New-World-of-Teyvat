@@ -4,7 +4,7 @@
  * 处理顺序固定为「业务规则 → Prettier」：
  * 1. 数学区（$...$ / $$...$$）内剥离链接语法；
  * 2. 列表块规范化（前后空行、项间空行、结尾标点）；
- * 3. 逐行规则：引号、括号、数字区间、标题序号、`---` 分隔线、文章一级标题、空行压缩；
+ * 3. 逐行规则：引号、括号、加粗标记空格、数字区间、标题序号、`---` 分隔线、文章一级标题、空行压缩；
  * 4. 调用 Prettier（含 prettier-plugin-lint-md）统一通用排版。
  */
 
@@ -99,6 +99,47 @@ function fixParentheses(text, urlParts) {
     return result;
 }
 
+// --- 规则 0f：加粗标记空格 ---------------------------------------------
+// ** 是渲染后不可见的语法标记：全角字符侧不留半角空格，半角字符侧保留词间距。
+
+const FULLWIDTH_CHAR_RE =
+    /[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef\u2014\u2026\u2018\u2019\u201c\u201d]/;
+const FULLWIDTH_PUNCT_RE = /[。，、；：！？…—「」『』（）《》〈〉【】〔〕]/;
+
+function isFullWidthChar(ch) {
+    return Boolean(ch) && FULLWIDTH_CHAR_RE.test(ch);
+}
+
+function fixBoldSpacing(text, skip) {
+    if (skip) return text;
+    // 1. 标记内侧紧邻空格（按最近的成对标记处理，避免跨粗体误伤）
+    text = text.replace(/\*\*([^*\n]+)\*\*/g, (match, inner) => {
+        const content = inner.replace(/^[ \t]+/, '').replace(/[ \t]+$/, '');
+        return `**${content}**`;
+    });
+    // 2. 闭合标记后的空格
+    text = text.replace(
+        /(\*\*)[ \t]+(?=[^\s|*])/g,
+        (match, stars, offset, whole) => {
+            const left = whole[offset - 1];
+            const right = whole[offset + match.length];
+            if (!left || /\s/.test(left) || left === '|' || left === '*') return match;
+            if (!isFullWidthChar(left)) return match;
+            return isFullWidthChar(right) || FULLWIDTH_PUNCT_RE.test(left) ? stars : match;
+        },
+    );
+    // 3. 开标记前的空格
+    text = text.replace(
+        /([^\s|])[ \t]+(\*\*)(?=[^\s*])/g,
+        (match, left, stars, offset, whole) => {
+            const right = whole[offset + match.length];
+            if (!isFullWidthChar(left) || !isFullWidthChar(right)) return match;
+            return left + stars;
+        },
+    );
+    return text;
+}
+
 // --- 规则 2：数字区间 - → ~ --------------------------------------------
 
 function fixNumberDash(text) {
@@ -132,6 +173,7 @@ function removeHeadingNumber(text) {
 
 function processLine(rawLine) {
     let line = rawLine.replace(/\t/g, '    ');
+    const isTableRow = line.trimStart().startsWith('|');
     const code = protectInlineCode(line);
     const urls = protectUrls(code.text);
 
@@ -144,6 +186,7 @@ function processLine(rawLine) {
     text = fixNumberDash(text);
 
     text = restoreUrls(text, urls.parts);
+    text = fixBoldSpacing(text, isTableRow);
     text = restoreInlineCode(text, code.parts);
     return removeHeadingNumber(text);
 }
