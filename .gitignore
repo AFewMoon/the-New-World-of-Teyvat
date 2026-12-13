@@ -19,6 +19,10 @@ desktop.ini
 *.swo
 *~
 
+# Agent 工作目录与本地临时产物
+.trae/
+.tmp_render/
+
 # Node
 node_modules/
 
