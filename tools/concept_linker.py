@@ -716,8 +716,10 @@ class LinkChecker:
         issues: list[dict[str, Any]] = []
         try:
             text = fp.read_text(encoding="utf-8")
-        except OSError:
-            return issues
+        except OSError as exc:
+            rel_file = fp.relative_to(self.base_dir).as_posix()
+            print(f"  警告: 无法读取 {rel_file}（{exc}），该文件的链接未校验")
+            return [{"file": rel_file, "line": 0, "url": "", "detail": "文件无法读取", "fix": None}]
         file_dir = fp.parent
         rel_file = fp.relative_to(self.base_dir).as_posix()
         in_fence = False
@@ -1126,9 +1128,10 @@ def main():
         if args.scan_only:
             print("\n  --scan-only 完成")
         else:
-            print("\n  扫描完成。请核对 concept_mappings.json，并运行 fix_punctuation.py 检查格式。")
+            print("\n  扫描完成。请核对 concept_mappings.json，并运行 npm run format 检查格式。")
     elif args.scan_only:
         print("  错误: --scan-only 需要触发扫描（周一或 --refresh）")
+        sys.exit(1)
     else:
         print("  本周已扫描过（周一自动刷新），加 --refresh 可强制刷新。")
 

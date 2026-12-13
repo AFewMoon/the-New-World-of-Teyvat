@@ -240,7 +240,6 @@ function fixItemEnd(item, isLast) {
 
 function fixListBlocks(lines) {
     const out = [];
-    let changed = false;
     const total = lines.length;
     let index = 0;
     let inCode = false;
@@ -287,10 +286,7 @@ function fixListBlocks(lines) {
             const itemMarker = current.match(LIST_MARKER_RE);
             if (itemMarker && itemMarker[1].length === indent) {
                 items.push(cursor);
-                if (pendingBlank) {
-                    changed = true;
-                    pendingBlank = false;
-                }
+                pendingBlank = false;
                 cursor += 1;
                 continue;
             }
@@ -315,15 +311,12 @@ function fixListBlocks(lines) {
                 !/^\s+\S/.test(prev)
             ) {
                 out.push('');
-                changed = true;
             }
         }
 
         items.forEach((itemIndex, itemPosition) => {
             const original = lines[itemIndex];
-            const fixed = fixItemEnd(original.replace(/\s+$/, ''), itemPosition === items.length - 1);
-            if (fixed !== original) changed = true;
-            out.push(fixed);
+            out.push(fixItemEnd(original.replace(/\s+$/, ''), itemPosition === items.length - 1));
         });
 
         const after = items[items.length - 1] + 1;
@@ -338,14 +331,13 @@ function fixListBlocks(lines) {
                 !/^\s+\S/.test(next)
             ) {
                 out.push('');
-                changed = true;
             }
         }
 
         index = items[items.length - 1] + 1;
     }
 
-    return { lines: out, changed };
+    return out;
 }
 
 // --- 逐行过滤：---、H1、空行压缩 ---------------------------------------
@@ -409,8 +401,7 @@ function isArticleFile(absolutePath) {
 
 function applyBusinessRules(text, absolutePath) {
     let result = fixLinksInMath(text);
-    const listResult = fixListBlocks(result.split('\n'));
-    result = listResult.lines.join('\n');
+    result = fixListBlocks(result.split('\n')).join('\n');
     return filterLines(result.split('\n'), isArticleFile(absolutePath));
 }
 
@@ -460,9 +451,8 @@ async function collectMarkdownFiles(ignoreDirs) {
 
 function parseArgs(argv) {
     const check = argv.includes('--check');
-    const write = argv.includes('--write') || !check;
     const files = argv.filter((arg) => !arg.startsWith('--'));
-    return { check, write, files };
+    return { check, files };
 }
 
 async function readMarkdown(absolutePath) {
@@ -495,9 +485,14 @@ async function main() {
 
     let files;
     if (args.files.length > 0) {
-        files = args.files
-            .map((file) => path.resolve(ROOT, file))
-            .filter((file) => fs.existsSync(file) && file.endsWith('.md'))
+        const resolved = args.files.map((file) => path.resolve(ROOT, file));
+        const missing = resolved.filter((file) => !fs.existsSync(file) || !file.endsWith('.md'));
+        missing.forEach((file) => {
+            console.log(`未找到：${path.relative(ROOT, file).split(path.sep).join('/')}`);
+            process.exitCode = 1;
+        });
+        files = resolved
+            .filter((file) => !missing.includes(file))
             .filter((file) => !isIgnored(path.relative(ROOT, file).split(path.sep).join('/'), ignoreDirs));
     } else {
         files = await collectMarkdownFiles(ignoreDirs);
@@ -505,6 +500,7 @@ async function main() {
 
     if (files.length === 0) {
         console.log('未找到任何 .md 文件，退出。');
+        process.exitCode = 1;
         return;
     }
 
