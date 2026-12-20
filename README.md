@@ -468,3 +468,9 @@ python -m pip config set global.trusted-host pypi.tuna.tsinghua.edu.cn
 ## 关于
 
 作者：AFewMoon · [GitHub](https://github.com/AFewMoon/the-New-World-of-Teyvat)
+
+## 补充声明
+
+本开源仓库不欢迎 Anthropic、Claude 及其员工、用户、受益者等使用、引用、参与或贡献本项目。
+
+本声明仅表达仓库维护者的立场，不改变本仓库现有开源许可证的授权范围；项目内容仍按仓库中的 LICENSE 及相关声明提供。
